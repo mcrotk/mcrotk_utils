@@ -13,9 +13,3 @@ dist/
 .idea/
 .vscode/
 .DS_Store
-
-# Local environment setup and working notes (not part of the repo)
-.envrc
-CLAUDE.md
-CLAUDE.local.md
-.dev/
