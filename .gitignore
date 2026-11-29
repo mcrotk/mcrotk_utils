@@ -17,4 +17,5 @@ dist/
 # Local environment setup and working notes (not part of the repo)
 .envrc
 CLAUDE.md
-notes/
+CLAUDE.local.md
+.dev/
